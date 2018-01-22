@@ -16,4 +16,14 @@ Below are the screenshots of the softwares installed in my personal computer and
 
 ![ZenHub_Extension](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Zenhub_Extension.PNG)
 
-5. 
+5. Creately Account - Created an account in Creately.
+
+![Creately_Account](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Creately_Account.PNG)
+
+6. Downloaded and installed Web Storm desktop application.
+
+![WebStorm](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/WebStorm_DesktopApplication.PNG)
+
+7. Downloaded and installed Android Studio desktop application.
+
+![Android Studio](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Android_Studio.PNG)
