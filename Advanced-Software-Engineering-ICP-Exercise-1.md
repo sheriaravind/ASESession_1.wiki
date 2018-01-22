@@ -20,10 +20,26 @@ Below are the screenshots of the softwares installed in my personal computer and
 
 ![Creately_Account](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Creately_Account.PNG)
 
-6. Downloaded and installed Web Storm desktop application.
+6. Web Storm - Downloaded and installed Web Storm desktop application.
 
 ![WebStorm](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/WebStorm_DesktopApplication.PNG)
 
-7. Downloaded and installed Android Studio desktop application.
+7. Android Studio - Downloaded and installed Android Studio desktop application.
 
 ![Android Studio](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Android_Studio.PNG)
+
+8. Brackets - Downloaded and installed the Brackets editor desktop application.
+
+![Brackets](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Brackets_Application.PNG)
+
+9. Ionic CLI and Node - Installed Ionic CLI
+
+![Ionic and Node JS](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Ionic.PNG)
+
+10. NPM - Installed Node and NPM
+
+![NPM](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Node_JS.PNG)
+
+11. JAVA (JDK) - Installed JDK.
+
+
