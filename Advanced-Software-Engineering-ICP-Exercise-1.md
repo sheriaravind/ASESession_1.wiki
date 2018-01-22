@@ -1,5 +1,9 @@
 Below are the screenshots of the softwares installed in my personal computer and different accounts created that are required for Advanced Software Engineering project and Assignments.
 
+Sarath Koppu, Class id_13 - Techical Partner ICP-1 WIKI Page link.
+
+https://github.com/sharathk91/ASEICP1/wiki/ASE-ICP-Exercise-1
+
 1. GitHub Desktop - Downloaded the GitHub desktop and added a file in to the cloned repository and pushed in to the GitHub web.
 
 ![GitHub_Desktop](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Github_Desktop.PNG)
