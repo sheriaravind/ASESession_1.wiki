@@ -1,4 +1,4 @@
-Aravind Sheri, Sharath Koppu
+Aravind Sheri, Sharath Koppu.
 Lab_Id - 10-2, Team - 10
 
 Sharath Koppu, Class id_13 - Techical Partner ICP-1 WIKI Page link.
