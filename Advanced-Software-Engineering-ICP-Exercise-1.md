@@ -1,9 +1,19 @@
 Below are the screenshots of the softwares installed in my personal computer and different accounts created that are required for Advanced Software Engineering project and Assignments.
 
 1. GitHub Desktop - Downloaded the GitHub desktop and added a file in to the cloned repository and pushed in to the GitHub web.
+
 ![GitHub_Desktop](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Github_Desktop.PNG)
 
 2. GitHub Account - Created a GitHub account and created a Repository ASESession1 and cloned the existing repository in to desktop application.
+
 ![GitHub_Account](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Github_Account.PNG)
 
-3.
+3. GitHub_Shell - Downloaded GitHub Shell Desktop Application.
+
+https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Github_Shell.PNG
+
+4. ZenHub Extension - Added the ZenHub Extension to the chrome browser.
+
+![ZenHub_Extension](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Zenhub_Extension.PNG)
+
+5. 
