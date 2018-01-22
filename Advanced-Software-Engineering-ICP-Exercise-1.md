@@ -10,7 +10,7 @@ Below are the screenshots of the softwares installed in my personal computer and
 
 3. GitHub_Shell - Downloaded GitHub Shell Desktop Application.
 
-https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Github_Shell.PNG
+![GitHub_Shell](https://raw.githubusercontent.com/sheriaravind/ASESession_1/master/Images_1/Github_Shell.PNG)
 
 4. ZenHub Extension - Added the ZenHub Extension to the chrome browser.
 
